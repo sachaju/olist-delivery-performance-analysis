@@ -1,0 +1,29 @@
+
+# Données sources et base de données
+/data/*.csv
+/olist.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Système
+.DS_Store
+Thumbs.db
+
+
+# Power BI
+OLIST_Dashboard.pbix
+
+# SQL project
+olist_code.sqbpro
